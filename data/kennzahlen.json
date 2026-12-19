@@ -1,6 +1,6 @@
 {
- "erzeugt_utc": "2026-12-12T18:59:11Z",
- "datenstand": "2026-12-12T18:59:11Z",
+ "erzeugt_utc": "2026-12-19T09:40:31Z",
+ "datenstand": "2026-12-19T09:40:31Z",
  "hinweis": "Uebergabe von Stufe 1 an die Kommentar-Routine. Alle Zahlen sind fertig gerechnet und duerfen nicht neu berechnet werden.",
  "charts": [
   {
@@ -15,17 +15,17 @@
     {
      "name": "EUR/USD",
      "status": "ok",
-     "stand": "2026-12-04",
-     "wert": 1.0841,
+     "stand": "2026-12-11",
+     "wert": 1.079,
      "frequenz": "taeglich",
-     "aenderung_woche": -0.0098,
-     "aenderung_monat": -0.0376,
-     "aenderung_quartal": -0.0777,
-     "aenderung_jahr": -0.0818,
-     "perzentil_10j": 24.3,
+     "aenderung_woche": -0.0051,
+     "aenderung_monat": -0.0363,
+     "aenderung_quartal": -0.0814,
+     "aenderung_jahr": -0.0966,
+     "perzentil_10j": 20.0,
      "min_10j": 0.9616,
      "max_10j": 1.2488,
-     "mittel_10j": 1.12467
+     "mittel_10j": 1.1247
     }
    ]
   },
@@ -41,62 +41,62 @@
     {
      "name": "Fed-Zielband, Obergrenze",
      "status": "ok",
-     "stand": "2026-12-12",
+     "stand": "2026-12-18",
      "wert": 4.25,
      "frequenz": "taeglich",
-     "aenderung_woche": 0.25,
+     "aenderung_woche": 0.0,
      "aenderung_monat": 0.25,
-     "aenderung_quartal": 0.5,
+     "aenderung_quartal": 0.25,
      "aenderung_jahr": 0.5,
-     "perzentil_10j": 71.2,
+     "perzentil_10j": 71.0,
      "min_10j": 0.25,
      "max_10j": 5.5,
-     "mittel_10j": 2.647
+     "mittel_10j": 2.65289
     },
     {
      "name": "Fed-Zielband, Untergrenze",
      "status": "ok",
-     "stand": "2026-12-12",
+     "stand": "2026-12-18",
      "wert": 4.0,
      "frequenz": "taeglich",
-     "aenderung_woche": 0.25,
+     "aenderung_woche": 0.0,
      "aenderung_monat": 0.25,
-     "aenderung_quartal": 0.5,
+     "aenderung_quartal": 0.25,
      "aenderung_jahr": 0.5,
-     "perzentil_10j": 71.2,
+     "perzentil_10j": 71.0,
      "min_10j": 0.0,
      "max_10j": 5.25,
-     "mittel_10j": 2.397
+     "mittel_10j": 2.40289
     },
     {
      "name": "EZB-Hauptrefinanzierungssatz",
      "status": "ok",
-     "stand": "2026-12-11",
+     "stand": "2026-12-18",
      "wert": 2.65,
      "frequenz": "taeglich",
      "aenderung_woche": 0.0,
      "aenderung_monat": 0.0,
-     "aenderung_quartal": 0.25,
+     "aenderung_quartal": 0.0,
      "aenderung_jahr": 0.5,
-     "perzentil_10j": 75.6,
+     "perzentil_10j": 75.4,
      "min_10j": 0.0,
      "max_10j": 4.5,
-     "mittel_10j": 1.31413
+     "mittel_10j": 1.3192
     },
     {
      "name": "BoJ-Tagesgeldsatz",
      "status": "ok",
-     "stand": "2026-10-01",
-     "wert": 1.227,
+     "stand": "2026-11-01",
+     "wert": 1.228,
      "frequenz": "monatlich",
-     "aenderung_woche": 0.184,
-     "aenderung_monat": 0.184,
-     "aenderung_quartal": 0.249,
+     "aenderung_woche": 0.001,
+     "aenderung_monat": 0.001,
+     "aenderung_quartal": 0.251,
      "aenderung_jahr": 0.75,
      "perzentil_10j": 99.2,
      "min_10j": -0.071,
-     "max_10j": 1.227,
-     "mittel_10j": 0.101116
+     "max_10j": 1.228,
+     "mittel_10j": 0.11157
     }
    ]
   },
@@ -112,32 +112,32 @@
     {
      "name": "Effective Fed Funds Rate",
      "status": "ok",
-     "stand": "2026-12-10",
+     "stand": "2026-12-17",
      "wert": 4.14,
      "frequenz": "taeglich",
-     "aenderung_woche": 0.25,
+     "aenderung_woche": 0.0,
      "aenderung_monat": 0.26,
-     "aenderung_quartal": 0.51,
-     "aenderung_jahr": 0.25,
-     "perzentil_10j": 72.4,
+     "aenderung_quartal": 0.26,
+     "aenderung_jahr": 0.5,
+     "perzentil_10j": 72.2,
      "min_10j": 0.04,
      "max_10j": 5.33,
-     "mittel_10j": 2.49856
+     "mittel_10j": 2.50579
     },
     {
      "name": "EZB-Einlagesatz",
      "status": "ok",
-     "stand": "2026-12-11",
+     "stand": "2026-12-18",
      "wert": 2.5,
      "frequenz": "taeglich",
      "aenderung_woche": 0.0,
      "aenderung_monat": 0.0,
-     "aenderung_quartal": 0.25,
+     "aenderung_quartal": 0.0,
      "aenderung_jahr": 0.5,
-     "perzentil_10j": 75.6,
+     "perzentil_10j": 75.4,
      "min_10j": -0.5,
      "max_10j": 4.0,
-     "mittel_10j": 0.919888
+     "mittel_10j": 0.925445
     }
    ]
   },
@@ -153,32 +153,32 @@
     {
      "name": "Realzins USA",
      "status": "ok",
-     "stand": "2026-12-10",
+     "stand": "2026-12-17",
      "wert": 1.21319,
      "frequenz": "taeglich",
-     "aenderung_woche": 0.25,
+     "aenderung_woche": 0.0,
      "aenderung_monat": 0.26,
-     "aenderung_quartal": 0.14903,
-     "aenderung_jahr": -0.03033,
-     "perzentil_10j": 80.8,
+     "aenderung_quartal": -0.10097,
+     "aenderung_jahr": 0.219675,
+     "perzentil_10j": 80.6,
      "min_10j": -6.40238,
      "max_10j": 2.09981,
-     "mittel_10j": -0.639004
+     "mittel_10j": -0.633226
     },
     {
      "name": "Realzins Euroraum",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": -0.0427921,
+     "stand": "2026-12-18",
+     "wert": 0.132312,
      "frequenz": "taeglich",
      "aenderung_woche": 0.0,
      "aenderung_monat": 0.0,
-     "aenderung_quartal": 0.207456,
-     "aenderung_jahr": 0.279959,
-     "perzentil_10j": 82.6,
+     "aenderung_quartal": 0.13256,
+     "aenderung_jahr": 0.455063,
+     "perzentil_10j": 85.1,
      "min_10j": -4.78474,
      "max_10j": 1.34597,
-     "mittel_10j": -1.25239
+     "mittel_10j": -1.24778
     }
    ]
   },
@@ -194,32 +194,32 @@
     {
      "name": "USA, erwarteter Satz in einem Jahr",
      "status": "ok",
-     "stand": "2026-12-10",
-     "wert": 4.86006,
+     "stand": "2026-12-17",
+     "wert": 4.89006,
      "frequenz": "taeglich",
-     "aenderung_woche": -0.15015,
-     "aenderung_monat": -0.04022,
-     "aenderung_quartal": 0.01931,
-     "aenderung_jahr": 1.36004,
-     "perzentil_10j": 98.0,
+     "aenderung_woche": 0.03,
+     "aenderung_monat": -0.11032,
+     "aenderung_quartal": -0.05064,
+     "aenderung_jahr": 1.42006,
+     "perzentil_10j": 98.1,
      "min_10j": 0.080009,
      "max_10j": 5.25104,
-     "mittel_10j": 2.61768
+     "mittel_10j": 2.62407
     },
     {
      "name": "Euroraum, erwarteter Satz in einem Jahr",
      "status": "ok",
-     "stand": "2026-12-10",
-     "wert": 2.99978,
+     "stand": "2026-12-17",
+     "wert": 2.9716,
      "frequenz": "taeglich",
-     "aenderung_woche": -0.11024,
-     "aenderung_monat": -0.12405,
-     "aenderung_quartal": -0.27976,
-     "aenderung_jahr": 0.76097,
-     "perzentil_10j": 96.9,
+     "aenderung_woche": -0.02818,
+     "aenderung_monat": -0.23608,
+     "aenderung_quartal": -0.35656,
+     "aenderung_jahr": 0.77108,
+     "perzentil_10j": 96.8,
      "min_10j": -1.04407,
      "max_10j": 3.47478,
-     "mittel_10j": 0.668861
+     "mittel_10j": 0.676093
     }
    ]
   },
@@ -276,32 +276,32 @@
     {
      "name": "Fed-Bilanzsumme",
      "status": "ok",
-     "stand": "2026-12-09",
-     "wert": 775.08,
+     "stand": "2026-12-16",
+     "wert": 775.836,
      "frequenz": "woechentlich",
-     "aenderung_woche": 0.613,
-     "aenderung_monat": -0.58,
-     "aenderung_quartal": 0.286,
-     "aenderung_jahr": 23.83,
-     "perzentil_10j": 48.9,
+     "aenderung_woche": 0.756,
+     "aenderung_monat": -1.056,
+     "aenderung_quartal": 0.36,
+     "aenderung_jahr": 24.182,
+     "perzentil_10j": 50.4,
      "min_10j": 432.184,
      "max_10j": 1030.53,
-     "mittel_10j": 743.554
+     "mittel_10j": 744.056
     },
     {
      "name": "Eurosystem-Bilanzsumme",
      "status": "ok",
-     "stand": "2026-12-06",
-     "wert": 511.883,
+     "stand": "2026-12-13",
+     "wert": 512.491,
      "frequenz": "woechentlich",
-     "aenderung_woche": -2.242,
-     "aenderung_monat": -4.669,
-     "aenderung_quartal": -1.782,
-     "aenderung_jahr": -21.898,
-     "perzentil_10j": 35.4,
-     "min_10j": 313.626,
+     "aenderung_woche": 0.608,
+     "aenderung_monat": -1.26,
+     "aenderung_quartal": -1.092,
+     "aenderung_jahr": -20.219,
+     "perzentil_10j": 35.8,
+     "min_10j": 315.447,
      "max_10j": 767.692,
-     "mittel_10j": 538.34
+     "mittel_10j": 538.721
     }
    ]
   },
@@ -317,17 +317,17 @@
     {
      "name": "Netto-Liquidität",
      "status": "ok",
-     "stand": "2026-12-09",
-     "wert": 5.87531,
+     "stand": "2026-12-16",
+     "wert": 5.89013,
      "frequenz": "woechentlich",
-     "aenderung_woche": 0.10111,
-     "aenderung_monat": 0.08457,
-     "aenderung_quartal": 0.01846,
-     "aenderung_jahr": 0.27921,
-     "perzentil_10j": 55.0,
+     "aenderung_woche": 0.01482,
+     "aenderung_monat": 0.04579,
+     "aenderung_quartal": 0.02599,
+     "aenderung_jahr": 0.21482,
+     "perzentil_10j": 55.7,
      "min_10j": 3.48917,
      "max_10j": 7.1371,
-     "mittel_10j": 5.34274
+     "mittel_10j": 5.34641
     }
    ]
   },
@@ -343,32 +343,32 @@
     {
      "name": "USA, 10J minus 2J",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": 0.14,
+     "stand": "2026-12-18",
+     "wert": 0.17,
      "frequenz": "taeglich",
-     "aenderung_woche": -0.08,
-     "aenderung_monat": -0.11,
-     "aenderung_quartal": -0.19,
-     "aenderung_jahr": -0.48,
-     "perzentil_10j": 26.8,
+     "aenderung_woche": 0.03,
+     "aenderung_monat": -0.1,
+     "aenderung_quartal": -0.08,
+     "aenderung_jahr": -0.49,
+     "perzentil_10j": 29.9,
      "min_10j": -1.08,
      "max_10j": 1.59,
-     "mittel_10j": 0.333084
+     "mittel_10j": 0.330804
     },
     {
      "name": "Eurozone, 10J minus 2J",
      "status": "ok",
-     "stand": "2026-12-10",
-     "wert": 0.226115,
+     "stand": "2026-12-17",
+     "wert": 0.244487,
      "frequenz": "taeglich",
-     "aenderung_woche": -0.038677,
-     "aenderung_monat": -0.086178,
-     "aenderung_quartal": -0.176498,
-     "aenderung_jahr": -0.586946,
-     "perzentil_10j": 23.4,
+     "aenderung_woche": 0.018372,
+     "aenderung_monat": -0.08752,
+     "aenderung_quartal": -0.094826,
+     "aenderung_jahr": -0.598869,
+     "perzentil_10j": 25.2,
      "min_10j": -0.643889,
      "max_10j": 1.35898,
-     "mittel_10j": 0.494714
+     "mittel_10j": 0.492886
     }
    ]
   },
@@ -425,7 +425,7 @@
     {
      "name": "Euroraum (EZB Bank Lending Survey)",
      "status": "ok",
-     "stand": "2026-12-12",
+     "stand": "2026-12-19",
      "wert": 0.214923,
      "frequenz": "quartalsweise",
      "aenderung_woche": -3.88199,
@@ -460,17 +460,17 @@
     {
      "name": "Chicago Fed NFCI",
      "status": "ok",
-     "stand": "2026-12-04",
-     "wert": -0.422,
+     "stand": "2026-12-11",
+     "wert": -0.433,
      "frequenz": "woechentlich",
-     "aenderung_woche": 0.001,
-     "aenderung_monat": 0.028,
-     "aenderung_quartal": 0.116,
-     "aenderung_jahr": 0.087,
-     "perzentil_10j": 70.1,
+     "aenderung_woche": -0.004,
+     "aenderung_monat": 0.006,
+     "aenderung_quartal": 0.098,
+     "aenderung_jahr": 0.079,
+     "perzentil_10j": 67.4,
      "min_10j": -0.694,
      "max_10j": 0.304,
-     "mittel_10j": -0.459195
+     "mittel_10j": -0.459172
     }
    ]
   },
@@ -495,32 +495,32 @@
     {
      "name": "High Yield (OAS)",
      "status": "ok",
-     "stand": "2026-12-10",
-     "wert": 3.76,
+     "stand": "2026-12-17",
+     "wert": 3.71,
      "frequenz": "taeglich",
-     "aenderung_woche": 0.28,
-     "aenderung_monat": 0.46,
-     "aenderung_quartal": 1.06,
-     "aenderung_jahr": 0.85,
-     "perzentil_10j": 97.2,
+     "aenderung_woche": -0.05,
+     "aenderung_monat": 0.28,
+     "aenderung_quartal": 1.01,
+     "aenderung_jahr": 0.72,
+     "perzentil_10j": 95.9,
      "min_10j": 2.59,
      "max_10j": 4.61,
-     "mittel_10j": 3.0565
+     "mittel_10j": 3.05793
     },
     {
      "name": "Investment Grade (OAS)",
      "status": "ok",
-     "stand": "2026-12-10",
-     "wert": 0.97,
+     "stand": "2026-12-17",
+     "wert": 0.99,
      "frequenz": "taeglich",
-     "aenderung_woche": 0.04,
+     "aenderung_woche": 0.02,
      "aenderung_monat": 0.07,
-     "aenderung_quartal": 0.17,
-     "aenderung_jahr": 0.19,
-     "perzentil_10j": 84.3,
+     "aenderung_quartal": 0.21,
+     "aenderung_jahr": 0.18,
+     "perzentil_10j": 87.9,
      "min_10j": 0.73,
      "max_10j": 1.21,
-     "mittel_10j": 0.869032
+     "mittel_10j": 0.868713
     }
    ]
   },
@@ -553,7 +553,7 @@
     {
      "name": "CAPE USA (S&P 500)",
      "status": "ok",
-     "stand": "2026-12-12",
+     "stand": "2026-12-19",
      "wert": 38.3314,
      "frequenz": "monatlich",
      "aenderung_woche": -0.0403,
@@ -719,17 +719,17 @@
     {
      "name": "RSP / SPY",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": 108.304,
+     "stand": "2026-12-18",
+     "wert": 106.564,
      "frequenz": "taeglich",
-     "aenderung_woche": -0.506,
-     "aenderung_monat": 2.676,
-     "aenderung_quartal": 6.965,
-     "aenderung_jahr": 6.453,
-     "perzentil_10j": 17.1,
+     "aenderung_woche": -1.74,
+     "aenderung_monat": 0.217,
+     "aenderung_quartal": 6.1,
+     "aenderung_jahr": 4.159,
+     "perzentil_10j": 13.4,
      "min_10j": 97.6731,
      "max_10j": 140.289,
-     "mittel_10j": 122.624
+     "mittel_10j": 122.56
     }
    ]
   },
@@ -754,32 +754,32 @@
     {
      "name": "VIX (S&P 500)",
      "status": "ok",
-     "stand": "2026-12-10",
-     "wert": 26.23,
+     "stand": "2026-12-17",
+     "wert": 20.38,
      "frequenz": "taeglich",
-     "aenderung_woche": 7.77,
-     "aenderung_monat": 6.77,
-     "aenderung_quartal": 8.39,
-     "aenderung_jahr": 10.46,
-     "perzentil_10j": 88.0,
+     "aenderung_woche": -5.85,
+     "aenderung_monat": -5.08,
+     "aenderung_quartal": 4.94,
+     "aenderung_jahr": 2.76,
+     "perzentil_10j": 69.5,
      "min_10j": 9.14,
      "max_10j": 82.69,
-     "mittel_10j": 18.7387
+     "mittel_10j": 18.7599
     },
     {
      "name": "VSTOXX (EURO STOXX 50)",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": 19.3744,
+     "stand": "2026-12-18",
+     "wert": 16.6138,
      "frequenz": "taeglich",
-     "aenderung_woche": 1.6552,
-     "aenderung_monat": 2.1625,
-     "aenderung_quartal": 1.7881,
-     "aenderung_jahr": 4.3345,
-     "perzentil_10j": 63.8,
+     "aenderung_woche": -2.7606,
+     "aenderung_monat": -5.5683,
+     "aenderung_quartal": -1.7114,
+     "aenderung_jahr": 1.0842,
+     "perzentil_10j": 38.7,
      "min_10j": 10.6783,
      "max_10j": 85.6206,
-     "mittel_10j": 19.4637
+     "mittel_10j": 19.4691
     }
    ]
   },
@@ -892,17 +892,17 @@
     {
      "name": "Philadelphia Fed, Industrie (USA)",
      "status": "ok",
-     "stand": "2026-11-01",
-     "wert": -0.141477,
+     "stand": "2026-12-01",
+     "wert": -0.355221,
      "frequenz": "monatlich",
-     "aenderung_woche": -0.781201,
-     "aenderung_monat": -0.781201,
-     "aenderung_quartal": -2.19914,
-     "aenderung_jahr": 0.30499,
-     "perzentil_10j": 34.7,
-     "min_10j": -3.61943,
-     "max_10j": 2.13257,
-     "mittel_10j": 0.129816
+     "aenderung_woche": -0.214161,
+     "aenderung_monat": -0.214161,
+     "aenderung_quartal": -1.90067,
+     "aenderung_jahr": 0.594295,
+     "perzentil_10j": 29.8,
+     "min_10j": -3.62117,
+     "max_10j": 2.1344,
+     "mittel_10j": 0.126685
     },
     {
      "name": "Industrievertrauen Euroraum (OECD)",
@@ -934,17 +934,17 @@
     {
      "name": "USA",
      "status": "ok",
-     "stand": "2026-10-01",
-     "wert": 6.82341,
+     "stand": "2026-11-01",
+     "wert": 6.24828,
      "frequenz": "monatlich",
-     "aenderung_woche": 0.25446,
-     "aenderung_monat": 0.25446,
-     "aenderung_quartal": 2.29299,
-     "aenderung_jahr": 4.09258,
-     "perzentil_10j": 81.8,
+     "aenderung_woche": -0.64556,
+     "aenderung_monat": -0.64556,
+     "aenderung_quartal": 0.52375,
+     "aenderung_jahr": 3.47786,
+     "perzentil_10j": 77.7,
      "min_10j": -19.5057,
      "max_10j": 51.4948,
-     "mittel_10j": 5.15672
+     "mittel_10j": 5.17949
     },
     {
      "name": "Euroraum",
@@ -975,33 +975,32 @@
     {
      "name": "USA",
      "status": "ok",
-     "stand": "2026-10-01",
-     "wert": 1.65939,
+     "stand": "2026-11-01",
+     "wert": 1.84098,
      "frequenz": "monatlich",
-     "aenderung_woche": -0.01326,
-     "aenderung_monat": -0.01326,
-     "aenderung_quartal": 0.739533,
-     "aenderung_jahr": 0.41351,
-     "perzentil_10j": 71.9,
+     "aenderung_woche": 0.00948,
+     "aenderung_monat": 0.00948,
+     "aenderung_quartal": 0.52834,
+     "aenderung_jahr": 0.73511,
+     "perzentil_10j": 73.6,
      "min_10j": -17.3306,
      "max_10j": 16.5534,
-     "mittel_10j": 0.440533
+     "mittel_10j": 0.471938
     },
     {
      "name": "Euroraum",
-     "status": "veraltet",
-     "stand": "2026-09-01",
-     "wert": -0.913706,
+     "status": "ok",
+     "stand": "2026-10-01",
+     "wert": -0.305188,
      "frequenz": "monatlich",
-     "warnung": "Diese Reihe steht seit 2026-09-01 still. Der Abruf lief, aber die Quelle hat nicht aktualisiert. Der Wert ist NICHT aktuell.",
-     "aenderung_woche": 0.204184,
-     "aenderung_monat": 0.204184,
-     "aenderung_quartal": -0.609137,
-     "aenderung_jahr": -2.66991,
-     "perzentil_10j": 33.1,
+     "aenderung_woche": 0.606666,
+     "aenderung_monat": 0.606666,
+     "aenderung_quartal": 0.202426,
+     "aenderung_jahr": -1.85478,
+     "perzentil_10j": 44.6,
      "min_10j": -28.7287,
      "max_10j": 41.573,
-     "mittel_10j": 0.394911
+     "mittel_10j": 0.390383
     }
    ]
   },
@@ -1037,17 +1036,17 @@
     {
      "name": "Euroraum (Kern-HVPI)",
      "status": "ok",
-     "stand": "2026-10-01",
-     "wert": 2.54279,
+     "stand": "2026-11-01",
+     "wert": 2.36769,
      "frequenz": "monatlich",
-     "aenderung_woche": 0.04254,
-     "aenderung_monat": 0.04254,
-     "aenderung_quartal": 0.07144,
-     "aenderung_jahr": 0.15195,
-     "perzentil_10j": 65.3,
+     "aenderung_woche": -0.1751,
+     "aenderung_monat": -0.1751,
+     "aenderung_quartal": -0.01705,
+     "aenderung_jahr": -0.04698,
+     "perzentil_10j": 58.7,
      "min_10j": 0.209839,
      "max_10j": 5.68795,
-     "mittel_10j": 2.14142
+     "mittel_10j": 2.15489
     }
    ]
   },
@@ -1063,17 +1062,17 @@
     {
      "name": "Kupfer / Gold",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": 0.00143949,
+     "stand": "2026-12-18",
+     "wert": 0.00146361,
      "frequenz": "taeglich",
-     "aenderung_woche": -3.488e-05,
-     "aenderung_monat": -0.00012894,
-     "aenderung_quartal": -2.788e-05,
-     "aenderung_jahr": 0.0001812,
-     "perzentil_10j": 12.5,
+     "aenderung_woche": 2.412e-05,
+     "aenderung_monat": -4.886e-05,
+     "aenderung_quartal": -3.134e-05,
+     "aenderung_jahr": 0.00023403,
+     "perzentil_10j": 13.7,
      "min_10j": 0.00110475,
      "max_10j": 0.00267911,
-     "mittel_10j": 0.00192392
+     "mittel_10j": 0.00192228
     }
    ]
   },
@@ -1089,17 +1088,17 @@
     {
      "name": "Gold",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": 3743.7,
+     "stand": "2026-12-18",
+     "wert": 3677.9,
      "frequenz": "taeglich",
-     "aenderung_woche": -39.6,
-     "aenderung_monat": -256.8,
-     "aenderung_quartal": -665.2,
-     "aenderung_jahr": -569.3,
-     "perzentil_10j": 88.1,
-     "min_10j": 1127.8,
+     "aenderung_woche": -65.8,
+     "aenderung_monat": -64.0,
+     "aenderung_quartal": -747.0,
+     "aenderung_jahr": -686.6,
+     "perzentil_10j": 87.5,
+     "min_10j": 1128.8,
      "max_10j": 5318.4,
-     "mittel_10j": 2138.51
+     "mittel_10j": 2143.57
     }
    ]
   },
@@ -1115,17 +1114,17 @@
     {
      "name": "Silber",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": 43.292,
+     "stand": "2026-12-18",
+     "wert": 42.746,
      "frequenz": "taeglich",
-     "aenderung_woche": -2.391,
-     "aenderung_monat": -8.589,
-     "aenderung_quartal": -21.262,
-     "aenderung_jahr": -20.637,
-     "perzentil_10j": 88.0,
+     "aenderung_woche": -0.546,
+     "aenderung_monat": -2.253,
+     "aenderung_quartal": -23.81,
+     "aenderung_jahr": -21.846,
+     "perzentil_10j": 87.7,
      "min_10j": 11.735,
      "max_10j": 115.08,
-     "mittel_10j": 27.3701
+     "mittel_10j": 27.4214
     }
    ]
   },
@@ -1141,17 +1140,17 @@
     {
      "name": "Kupfer",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": 5.389,
+     "stand": "2026-12-18",
+     "wert": 5.383,
      "frequenz": "taeglich",
-     "aenderung_woche": -0.189,
-     "aenderung_monat": -0.8855,
-     "aenderung_quartal": -1.0805,
-     "aenderung_jahr": -0.038,
-     "perzentil_10j": 89.6,
+     "aenderung_woche": -0.006,
+     "aenderung_monat": -0.2765,
+     "aenderung_quartal": -1.232,
+     "aenderung_jahr": 0.0165,
+     "perzentil_10j": 89.5,
      "min_10j": 2.1195,
      "max_10j": 6.8035,
-     "mittel_10j": 3.83561
+     "mittel_10j": 3.84099
     }
    ]
   },
@@ -1167,17 +1166,17 @@
     {
      "name": "Weizen",
      "status": "ok",
-     "stand": "2026-12-11",
-     "wert": 196.487,
+     "stand": "2026-12-18",
+     "wert": 202.274,
      "frequenz": "taeglich",
-     "aenderung_woche": -8.359,
-     "aenderung_monat": -23.791,
-     "aenderung_quartal": -63.291,
-     "aenderung_jahr": 0.092,
-     "perzentil_10j": 40.2,
+     "aenderung_woche": 5.787,
+     "aenderung_monat": -7.165,
+     "aenderung_quartal": -60.168,
+     "aenderung_jahr": 15.708,
+     "perzentil_10j": 49.3,
      "min_10j": 142.29,
      "max_10j": 523.69,
-     "mittel_10j": 217.871
+     "mittel_10j": 217.978
     }
    ]
   },
@@ -1193,17 +1192,17 @@
     {
      "name": "Brent",
      "status": "ok",
-     "stand": "2026-12-08",
-     "wert": 101.36,
+     "stand": "2026-12-15",
+     "wert": 83.33,
      "frequenz": "taeglich",
-     "aenderung_woche": 3.08,
-     "aenderung_monat": 3.53,
-     "aenderung_quartal": -4.76,
-     "aenderung_jahr": 38.06,
-     "perzentil_10j": 91.9,
+     "aenderung_woche": -18.03,
+     "aenderung_monat": -11.84,
+     "aenderung_quartal": -47.47,
+     "aenderung_jahr": 21.78,
+     "perzentil_10j": 75.0,
      "min_10j": 9.12,
      "max_10j": 138.21,
-     "mittel_10j": 72.8733
+     "mittel_10j": 72.9421
     }
    ]
   },
